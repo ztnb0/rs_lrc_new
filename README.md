@@ -9,25 +9,14 @@ The architecture follows master-worker style, like many state-of-art distributed
   - Reed-Solomon Codes
     - basic RS Code
 
-  - Locally Repairable Codes (LRCs)
+  - Locally Repairable Codes (LRC)
     - Azure-LRC (Microsoft's Azure LRC)
-    - Azure-LRC+1
-    - Optimal-LRC
-    - Optimal-Cauchy-LRC (Google's LRC)
-    - Uniform-Cauchy-LRC (Google's LRC)
-
-  - Product Codes
-    - basic Product Code
-    - HVPC, Product Code without global parity blocks
 
 - Operations include
 
   - set/write
-  - get/read, including solutions for degraded read
-  - delete
-  - block repair, node repair
   - stripe merging
-    - now support `RS Codes`, `Azure-LRC`, `PCs` with `optimal` placement rule
+    - now support `RS Codes`, `Azure-LRC`,placement rule
 
 - Implementations for storing data
 
