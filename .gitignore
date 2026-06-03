@@ -1,0 +1,28 @@
+# Build artifacts
+project/build/
+project/out/
+
+# Root-level third-party dependencies (can be reinstalled)
+third_party/
+
+# Compiled libraries and objects
+*.so
+*.a
+*.la
+*.o
+*.obj
+*.exe
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Experiment outputs
+res/
